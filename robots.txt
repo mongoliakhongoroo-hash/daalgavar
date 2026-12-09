@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mongoliakhongoroo-hash.github.io/daalgavar/sitemap.xml
